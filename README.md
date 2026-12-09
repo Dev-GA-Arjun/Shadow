@@ -20,9 +20,6 @@
 
 It started as an experiment in making a little character feel alive.
 
-## SEE SHADOW IN ACTION
-
-<!-- Add actual recordings converted to GIFs -->
 
 ## SEE SHADOW IN ACTION
 
