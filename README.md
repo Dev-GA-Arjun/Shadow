@@ -1,52 +1,89 @@
-# Shadow for Windows
+ 
+<div align="center">
 
-Shadow is a small, transparent desktop cat built with Godot 4.7.2. Version 1.0.0 keeps the existing ink-cat artwork and modular rig. It is not activity-aware.
+# Shadow
 
-## Install
+### a little ink cat. a tiny presence on desktop.
 
-1. Run `build/release/Shadow-1.0.0-win64.exe` from this workspace, or download that asset when the v1.0.0 release is published.
-2. Use 64-bit Windows 10 or 11.
-3. Shadow opens as a borderless, transparent, always-on-top 640 × 420 window. Only Shadow is drawn; the rest of the window is transparent.
+`GODOT 4.7.2` · `WINDOWS 10/11` · `VERSION 1.0.0`
 
-The Windows build is not code-signed. Windows may show a SmartScreen prompt.
+[**Download for Windows**](https://github.com/Dev-GA-Arjun/Shadow/releases/latest) · [Source Code](https://github.com/Dev-GA-Arjun/Shadow)
 
-## Controls
+<!-- Add your actual Shadow hero screenshot here -->
+<!-- ![Shadow on desktop](docs/media/shadow-hero.png) -->
 
-- **Hold the left mouse button on Shadow for 3 seconds** to activate chasing. Shadow watches the pointer during the hold and briefly twitches both ears when chase activates.
-- Keep holding to move Shadow toward the pointer. Releasing immediately stops chase and returns Shadow to relaxed behavior.
-- **Right-click Shadow** for Idle, Sit, Sleep, Always on Top, Hide, and Quit.
-- **Scroll over Shadow's head** to pet.
-- **Hide** minimizes Shadow to the taskbar. Restore it from its taskbar button.
-- **P** pauses or resumes interaction while the window has focus.
-- **Esc**, **Q**, **F12**, or **Alt+F4** quits while the window has focus.
+</div>
 
-Transparent areas outside Shadow's hit polygon pass mouse input to applications underneath. During an active hold, Shadow temporarily captures input across its small window so it can keep following the pointer. Since the window is click-through elsewhere, the initial hold must begin on Shadow; starting a hold over another application would require a system-wide mouse hook.
+---
 
-## Build from source
+It started as an experiment in making a little character feel alive.
 
-1. Install Godot 4.7.2 and its matching Windows Desktop export templates.
-2. Open `project.godot` in Godot.
-3. Run `scenes/desktop/desktop_pet.tscn` for the desktop pet or `scenes/preview/buddy_preview.tscn` to inspect the rig and animations.
-4. Export the **Windows Desktop** preset to `build/release/Shadow-1.0.0-win64.exe`.
+## SEE SHADOW IN ACTION
 
-The release executable is x86_64, embeds its project data, and is unsigned. Use `Alt+F4` if you need to close the running pet quickly.
+<!-- Add actual recordings converted to GIFs -->
 
-## Limitations and safety
+| Following you | Taking a nap |
+|:---:|:---:|
+| ![Shadow chasing the cursor](docs/media/shadow-chasing.gif) | ![Shadow sleeping](docs/media/shadow-sleeping.gif) |
 
-- Shadow does not monitor which applications are active. It does not record keystrokes, inspect documents, or send telemetry.
-- Automatic hiding for fullscreen applications is not implemented. Detecting other applications' fullscreen windows requires Windows-level foreground-window inspection.
-- There is no system-tray icon in v1.0.0. Godot does not provide a built-in Windows notification-area API; a tray icon would require native Windows interop or an extension. Hide/minimize and restore through the taskbar instead.
-- A long press started outside Shadow cannot be detected while transparent areas are passing input to other applications. A reliable global mouse hook would require native Windows integration and is not included.
-- Per-pixel transparency and taskbar restore behavior should be checked on the target Windows installation.
-- This workspace contains no Git repository metadata or configured remote, so the exported build has not been published as a GitHub release.
+| Petting | Surprise |
+|:---:|:---:|
+| ![Shadow being petted](docs/media/shadow-petting.gif) | ![Shadow reacting](docs/media/shadow-surprise.gif) |
 
-## Future direction: activity-aware Shadow
+## WHAT CAN SHADOW DO?
 
-The longer-term direction is local, privacy-conscious activity awareness:
+- **Follow your pointer:** Hold the left mouse button on Shadow for three seconds to activate chasing.
+- **React to attention:** Shadow watches the pointer and twitches its ears when chasing activates.
+- **Get petted:** Scroll over Shadow's head.
+- **Take a nap:** Use the right-click menu to put Shadow to sleep.
+- **Stay out of the way:** Transparent areas pass mouse input to applications underneath.
 
-- Recognize coding applications such as VS Code and Godot locally.
-- Offer happy or interested reactions during coding activity.
-- Sleep after an extended period of inactivity and wake when the user returns.
-- Do not log keystrokes, inspect documents, transmit activity data, or collect unrelated information.
+## GET YOUR OWN SHADOW CAT
 
-These are future goals, not features of v1.0.0.
+### Windows 10 / 11 · 64-bit
+
+1. Download `Shadow-1.0.0-win64.exe` from the [GitHub Releases page](https://github.com/Dev-GA-Arjun/Shadow/releases/latest).
+2. Open the downloaded executable.
+3. Shadow appears on your desktop.
+
+**Windows security notice:** Shadow is currently unsigned. Windows SmartScreen may display a warning when launching it.
+
+[**GET SHADOW →**](https://github.com/Dev-GA-Arjun/Shadow/releases/latest)
+
+## CONTROLS
+
+| Action | Input |
+|---|---|
+| Activate chasing | Hold left mouse on Shadow for 3 seconds |
+| Move Shadow | Keep holding and move the pointer |
+| Stop chasing | Release the left mouse button |
+| Pet | Scroll over Shadow's head |
+| Open menu | Right-click Shadow |
+| Pause / Resume | `P` |
+| Quit | `Esc` / `Q` / `F12` / `Alt + F4` |
+
+**Right-click menu:** Idle · Sit · Sleep · Always on Top · Hide · Quit.
+
+Hide minimizes Shadow to the taskbar. Restore it using its taskbar button.
+
+Transparent areas outside Shadow's hit region pass clicks to applications underneath. During an active chase, Shadow temporarily captures input within its window.
+
+The initial three-second hold must begin on Shadow itself. Global mouse tracking is not implemented.
+
+## UNDER THE HOOD
+
+Built with:
+
+- Godot 4.7.2
+- GDScript
+- Modular 2D character rig
+- Custom animation and mouse-interaction controllers
+- Transparent Windows desktop window
+
+
+<div align="center">
+
+
+Built by [Dev-GA-Arjun](https://github.com/Dev-GA-Arjun) with GitHub Copilot
+
+</div>
