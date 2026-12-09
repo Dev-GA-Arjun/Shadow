@@ -3,6 +3,8 @@
 
 # Shadow
 
+![shadow](gif/shadow-idle.gif)
+
 ### a little ink cat. a tiny presence on desktop.
 
 `GODOT 4.7.2` · `WINDOWS 10/11` · `VERSION 1.0.0`
@@ -22,13 +24,15 @@ It started as an experiment in making a little character feel alive.
 
 <!-- Add actual recordings converted to GIFs -->
 
+## SEE SHADOW IN ACTION
+
 | Following you | Taking a nap |
 |:---:|:---:|
-| ![Shadow chasing the cursor](gif/shadow-chasing.gif) | ![Shadow sleeping](gif/shadow-sleeping.gif) |
+| ![Shadow chasing the cursor](gif/shadow-chase.gif) | ![Shadow sleeping](gif/shadow-sleep.gif) |
 
 | Petting | Surprise |
 |:---:|:---:|
-| ![Shadow being petted](gif/shadow-petting.gif) | ![Shadow reacting](gif/shadow-surprise.gif) |
+| ![Shadow being petted](gif/shadow-petting.gif) | ![Shadow reacting](gif/shadow-suprise.gif) |
 
 ## WHAT CAN SHADOW DO?
 
