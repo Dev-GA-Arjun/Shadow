@@ -1,0 +1,134 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/buddy/buddy.gd" id="1_buddy"]
+[ext_resource type="Script" path="res://scripts/buddy/buddy_animation_controller.gd" id="2_anim"]
+[ext_resource type="Script" path="res://scripts/buddy/buddy_mouse_interaction.gd" id="12_mouse"]
+[ext_resource type="Texture2D" path="res://assets/buddy/parts/torso.png" id="3_torso"]
+[ext_resource type="Texture2D" path="res://assets/buddy/parts/head.png" id="4_head"]
+[ext_resource type="Texture2D" path="res://assets/buddy/parts/ear.png" id="5_ear"]
+[ext_resource type="Texture2D" path="res://assets/buddy/parts/paw_front.png" id="6_paw_f"]
+[ext_resource type="Texture2D" path="res://assets/buddy/parts/paw_back.png" id="7_paw_b"]
+[ext_resource type="Texture2D" path="res://assets/buddy/parts/tail_seg.png" id="8_tail_s"]
+[ext_resource type="Texture2D" path="res://assets/buddy/parts/tail_tip.png" id="9_tail_t"]
+[ext_resource type="Texture2D" path="res://assets/buddy/parts/eye_oval.png" id="10_eye"]
+[ext_resource type="Texture2D" path="res://assets/buddy/sprites/eyelid_mask.png" id="11_eyelid"]
+
+[node name="Buddy" type="Node2D"]
+script = ExtResource("1_buddy")
+
+[node name="VisualRoot" type="Node2D" parent="."]
+scale = Vector2(0.55, 0.55)
+
+[node name="BodyPivot" type="Node2D" parent="VisualRoot"]
+position = Vector2(0, -145)
+
+[node name="BackLegFar" type="Sprite2D" parent="VisualRoot/BodyPivot"]
+position = Vector2(68, 28)
+texture = ExtResource("7_paw_b")
+offset = Vector2(0, 46)
+
+[node name="FrontLegFar" type="Sprite2D" parent="VisualRoot/BodyPivot"]
+position = Vector2(-64, 30)
+texture = ExtResource("6_paw_f")
+offset = Vector2(0, 47)
+
+[node name="TailBase" type="Node2D" parent="VisualRoot/BodyPivot"]
+position = Vector2(124, -10)
+rotation = -0.45
+
+[node name="TailSeg1" type="Sprite2D" parent="VisualRoot/BodyPivot/TailBase"]
+texture = ExtResource("8_tail_s")
+offset = Vector2(44, 0)
+
+[node name="TailMid" type="Node2D" parent="VisualRoot/BodyPivot/TailBase"]
+position = Vector2(84, 0)
+rotation = -0.35
+
+[node name="TailSeg2" type="Sprite2D" parent="VisualRoot/BodyPivot/TailBase/TailMid"]
+texture = ExtResource("8_tail_s")
+offset = Vector2(44, 0)
+
+[node name="TailTip" type="Node2D" parent="VisualRoot/BodyPivot/TailBase/TailMid"]
+position = Vector2(84, 0)
+rotation = 0.4
+
+[node name="TailSeg3" type="Sprite2D" parent="VisualRoot/BodyPivot/TailBase/TailMid/TailTip"]
+texture = ExtResource("9_tail_t")
+offset = Vector2(34, 0)
+
+[node name="Torso" type="Sprite2D" parent="VisualRoot/BodyPivot"]
+texture = ExtResource("3_torso")
+
+[node name="BackLegNear" type="Sprite2D" parent="VisualRoot/BodyPivot"]
+position = Vector2(92, 33)
+texture = ExtResource("7_paw_b")
+offset = Vector2(0, 46)
+
+[node name="FrontLegNear" type="Sprite2D" parent="VisualRoot/BodyPivot"]
+position = Vector2(-88, 35)
+texture = ExtResource("6_paw_f")
+offset = Vector2(0, 47)
+
+[node name="HeadPivot" type="Node2D" parent="VisualRoot/BodyPivot"]
+position = Vector2(-114, -52)
+
+[node name="EarLeft" type="Sprite2D" parent="VisualRoot/BodyPivot/HeadPivot"]
+position = Vector2(-54, -84)
+rotation = -0.2
+texture = ExtResource("5_ear")
+offset = Vector2(0, -48)
+
+[node name="EarRight" type="Sprite2D" parent="VisualRoot/BodyPivot/HeadPivot"]
+position = Vector2(54, -84)
+rotation = 0.2
+texture = ExtResource("5_ear")
+offset = Vector2(0, -48)
+
+[node name="HeadSprite" type="Sprite2D" parent="VisualRoot/BodyPivot/HeadPivot"]
+position = Vector2(0, -14)
+texture = ExtResource("4_head")
+
+[node name="Eyes" type="Node2D" parent="VisualRoot/BodyPivot/HeadPivot"]
+position = Vector2(0, -14)
+
+[node name="EyeLeft" type="Sprite2D" parent="VisualRoot/BodyPivot/HeadPivot/Eyes"]
+position = Vector2(-46, -2)
+texture = ExtResource("10_eye")
+
+[node name="EyeRight" type="Sprite2D" parent="VisualRoot/BodyPivot/HeadPivot/Eyes"]
+position = Vector2(22, 0)
+texture = ExtResource("10_eye")
+
+[node name="EyelidLeftTop" type="Sprite2D" parent="VisualRoot/BodyPivot/HeadPivot/Eyes"]
+visible = false
+position = Vector2(-46, -34)
+scale = Vector2(0.32, 0)
+texture = ExtResource("11_eyelid")
+offset = Vector2(0, 64)
+
+[node name="EyelidRightTop" type="Sprite2D" parent="VisualRoot/BodyPivot/HeadPivot/Eyes"]
+visible = false
+position = Vector2(22, -32)
+scale = Vector2(0.32, 0)
+texture = ExtResource("11_eyelid")
+offset = Vector2(0, 64)
+
+[node name="EyelidLeftBottom" type="Sprite2D" parent="VisualRoot/BodyPivot/HeadPivot/Eyes"]
+visible = false
+position = Vector2(-46, 28)
+scale = Vector2(0.34, 0)
+texture = ExtResource("11_eyelid")
+offset = Vector2(0, -64)
+
+[node name="EyelidRightBottom" type="Sprite2D" parent="VisualRoot/BodyPivot/HeadPivot/Eyes"]
+visible = false
+position = Vector2(22, 30)
+scale = Vector2(0.34, 0)
+texture = ExtResource("11_eyelid")
+offset = Vector2(0, -64)
+
+[node name="AnimationController" type="Node" parent="."]
+script = ExtResource("2_anim")
+
+[node name="MouseInteraction" type="Node" parent="."]
+script = ExtResource("12_mouse")

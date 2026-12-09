@@ -1,0 +1,116 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/preview/buddy_preview.gd" id="1_preview"]
+[ext_resource type="PackedScene" path="res://scenes/buddy/buddy.tscn" id="2_buddy"]
+
+[node name="BuddyPreview" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_preview")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.847, 0.863, 0.89, 1)
+
+[node name="BuddyAnchor" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.68
+anchor_right = 0.5
+anchor_bottom = 0.68
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Buddy" parent="BuddyAnchor" instance=ExtResource("2_buddy")]
+
+[node name="HudPanel" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = -96.0
+offset_right = -12.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="HudPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HudPanel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StateLabel" type="Label" parent="HudPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "State: IDLE"
+horizontal_alignment = 1
+
+[node name="Buttons" type="HBoxContainer" parent="HudPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 6
+
+[node name="IdleButton" type="Button" parent="HudPanel/MarginContainer/VBoxContainer/Buttons"]
+layout_mode = 2
+text = "1. Idle"
+
+[node name="WalkButton" type="Button" parent="HudPanel/MarginContainer/VBoxContainer/Buttons"]
+layout_mode = 2
+text = "2. Walk"
+
+[node name="RunButton" type="Button" parent="HudPanel/MarginContainer/VBoxContainer/Buttons"]
+layout_mode = 2
+text = "3. Run"
+
+[node name="SitButton" type="Button" parent="HudPanel/MarginContainer/VBoxContainer/Buttons"]
+layout_mode = 2
+text = "4. Sit"
+
+[node name="SleepButton" type="Button" parent="HudPanel/MarginContainer/VBoxContainer/Buttons"]
+layout_mode = 2
+text = "5. Sleep"
+
+[node name="PawReachButton" type="Button" parent="HudPanel/MarginContainer/VBoxContainer/Buttons"]
+layout_mode = 2
+text = "6. Paw Reach"
+
+[node name="HappyButton" type="Button" parent="HudPanel/MarginContainer/VBoxContainer/Buttons"]
+layout_mode = 2
+text = "7. Happy"
+
+[node name="SurprisedButton" type="Button" parent="HudPanel/MarginContainer/VBoxContainer/Buttons"]
+layout_mode = 2
+text = "8. Surprised"
+
+[node name="BlinkButton" type="Button" parent="HudPanel/MarginContainer/VBoxContainer/Buttons"]
+layout_mode = 2
+text = "Blink"
+
+[node name="MouseButton" type="Button" parent="HudPanel/MarginContainer/VBoxContainer/Buttons"]
+layout_mode = 2
+text = "Mouse: ON (M)"
+
+[node name="FlipButton" type="Button" parent="HudPanel/MarginContainer/VBoxContainer/Buttons"]
+layout_mode = 2
+text = "Flip"
+
+[node name="BackdropButton" type="Button" parent="HudPanel/MarginContainer/VBoxContainer/Buttons"]
+layout_mode = 2
+text = "Backdrop"

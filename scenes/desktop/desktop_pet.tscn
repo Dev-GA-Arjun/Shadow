@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dtoi8njmw54dl"]
+
+[ext_resource type="Script" uid="uid://d4inahd874sxl" path="res://scripts/desktop/desktop_pet.gd" id="1_desktop"]
+[ext_resource type="PackedScene" path="res://scenes/buddy/buddy.tscn" id="2_buddy"]
+
+[node name="DesktopPet" type="Node2D" unique_id=598206464]
+script = ExtResource("1_desktop")
+
+[node name="Buddy" parent="." unique_id=1855719135 instance=ExtResource("2_buddy")]
+
+[node name="ContextMenu" type="PopupMenu" parent="." unique_id=811598521]
