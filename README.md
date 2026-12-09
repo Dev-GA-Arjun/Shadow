@@ -24,11 +24,11 @@ It started as an experiment in making a little character feel alive.
 
 | Following you | Taking a nap |
 |:---:|:---:|
-| ![Shadow chasing the cursor](docs/media/shadow-chasing.gif) | ![Shadow sleeping](docs/media/shadow-sleeping.gif) |
+| ![Shadow chasing the cursor](gif/shadow-chasing.gif) | ![Shadow sleeping](gif/shadow-sleeping.gif) |
 
 | Petting | Surprise |
 |:---:|:---:|
-| ![Shadow being petted](docs/media/shadow-petting.gif) | ![Shadow reacting](docs/media/shadow-surprise.gif) |
+| ![Shadow being petted](gif/shadow-petting.gif) | ![Shadow reacting](gif/shadow-surprise.gif) |
 
 ## WHAT CAN SHADOW DO?
 
