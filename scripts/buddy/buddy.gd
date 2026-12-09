@@ -1,7 +1,7 @@
 class_name Buddy
 extends Node2D
-## Reusable Buddy character root scene.
-## Anchors Buddy at ground level (0, 0) and exposes a clean state API for
+## Reusable Shadow character root scene.
+## Anchors Shadow at ground level (0, 0) and exposes a clean state API for
 ## cat-like movement, resting postures, paw interactions, reactions, and mouse toy mode.
 
 signal state_changed(new_state: BuddyAnimationController.State, previous_state: BuddyAnimationController.State)

@@ -1,6 +1,6 @@
 class_name BuddyAnimationController
 extends Node
-## Controls Buddy's cat-like postures, gaits, and independent tail/ear/eye motion.
+## Controls Shadow's cat-like postures, gaits, and independent tail/ear/eye motion.
 
 enum State {
 	IDLE,

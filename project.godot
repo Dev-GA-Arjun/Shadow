@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Buddy"
+config/name="Shadow"
 run/main_scene="res://scenes/desktop/desktop_pet.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 run/low_processor_mode=true

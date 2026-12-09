@@ -1,6 +1,6 @@
 class_name BuddyMouseInteraction
 extends Node
-## Long-press chase and grounded paw interaction for Buddy.
+## Long-press chase and grounded paw interaction for Shadow.
 
 enum InteractionState {
 	RELAXED,
@@ -358,7 +358,7 @@ func _face_towards(dx: float) -> void:
 
 
 func _aim_gaze(to_cursor: Vector2, strength: float) -> void:
-	# VisualRoot mirrors when Buddy faces right, so convert world X into rig-local X.
+	# VisualRoot mirrors when Shadow faces right, so convert world X into rig-local X.
 	var facing_sign := 1.0 if _buddy.facing_left else -1.0
 	_controller.set_look_target(Vector2(to_cursor.x * facing_sign, to_cursor.y), strength)
 

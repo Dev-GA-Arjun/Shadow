@@ -1,5 +1,5 @@
 extends Control
-## Preview harness for inspecting Buddy's cat-like postures, gaits,
+## Preview harness for inspecting Shadow's cat-like postures, gaits,
 ## independent tail/ear motion, and playful mouse-toy interaction.
 
 const BACKDROP_COLORS: Array[Color] = [

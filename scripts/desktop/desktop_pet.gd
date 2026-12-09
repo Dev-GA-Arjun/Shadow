@@ -1,5 +1,5 @@
 extends Node2D
-## Windows 11 transparent desktop pet host for Buddy.
+## Windows 11 transparent desktop pet host for Shadow.
 ## Manages window transparency, pointer input, always-on-top,
 ## long-press capture, low-CPU FPS scaling, and quit/pause controls.
 
@@ -25,7 +25,7 @@ func _ready() -> void:
 	_configure_desktop_window()
 	_configure_context_menu()
 
-	# Wait for the OS to apply the small floating-window size before positioning Buddy.
+	# Wait for the OS to apply the small floating-window size before positioning Shadow.
 	for _frame in range(3):
 		await get_tree().process_frame
 	_place_buddy_at_start()
@@ -112,7 +112,7 @@ func _configure_desktop_window() -> void:
 	DisplayServer.window_set_flag(DisplayServer.WINDOW_FLAG_TRANSPARENT, true)
 	DisplayServer.window_set_flag(DisplayServer.WINDOW_FLAG_ALWAYS_ON_TOP, always_on_top)
 	DisplayServer.window_set_size(PET_WINDOW_SIZE)
-	# Reset the region before installing Buddy's hit polygon after the window settles.
+	# Reset the region before installing Shadow's hit polygon after the window settles.
 	DisplayServer.window_set_mouse_passthrough(PackedVector2Array())
 	var initial_pos := Vector2i(
 		_usable_rect.position.x + _usable_rect.size.x - PET_WINDOW_SIZE.x - int(SCREEN_MARGIN.x),
@@ -156,8 +156,8 @@ func _configure_context_menu() -> void:
 	context_menu.add_separator()
 	context_menu.add_check_item("Always on Top", 4)
 	context_menu.add_separator()
-	context_menu.add_item("Hide Buddy (Minimize to taskbar)", 6)
-	context_menu.add_item("Quit Buddy (Esc / F12 / Alt+F4)", 5)
+	context_menu.add_item("Hide Shadow (Minimize to taskbar)", 6)
+	context_menu.add_item("Quit Shadow (Esc / F12 / Alt+F4)", 5)
 	context_menu.id_pressed.connect(_on_menu_id_pressed)
 	context_menu.popup_hide.connect(_on_menu_hidden)
 	_sync_menu_labels()
